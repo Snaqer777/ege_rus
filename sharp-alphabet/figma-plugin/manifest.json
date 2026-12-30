@@ -1,0 +1,9 @@
+{
+  "name": "Sharp Alphabet — Red Metal",
+  "id": "sharp-alphabet-red-metal",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-loading",
+  "networkAccess": {"allowedDomains": ["none"], "reasoning": "Плагин только рисует векторы в текущем файле Figma."}
+}
