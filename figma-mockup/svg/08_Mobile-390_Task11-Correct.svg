@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="700" viewBox="0 0 390 700">
+<title>08 · Орфография ЕГЭ — mobile 390, верно</title>
+<defs>
+<linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#A5B4FC"/>
+</linearGradient>
+<filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+<feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#1E293B" flood-opacity="0.16"/>
+</filter>
+<filter id="tabShadow" x="-30%" y="-60%" width="160%" height="220%">
+<feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#6366F1" flood-opacity="0.55"/>
+</filter>
+<filter id="btnShadow" x="-30%" y="-60%" width="160%" height="220%">
+<feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#6366F1" flood-opacity="0.60"/>
+</filter>
+<filter id="toastShadow" x="-30%" y="-80%" width="160%" height="260%">
+<feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#1E293B" flood-opacity="0.40"/>
+</filter>
+<filter id="logoShadow" x="-80%" y="-80%" width="260%" height="260%">
+<feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#6366F1" flood-opacity="0.60"/>
+</filter>
+</defs>
+<rect data-name="Background #F7F8FA" x="0" y="0" width="390" height="700" rx="0" fill="#F7F8FA" stroke="none" stroke-width="1"/>
+<rect data-name="Topbar / фон" x="0" y="0" width="390" height="60.5" rx="0" fill="#F7F8FA" stroke="none" stroke-width="1"/>
+<rect data-name="Topbar / Logo dot 16x16 r6 gradient" x="18" y="22.2" width="16" height="16" rx="6" fill="url(#logoGrad)" stroke="none" stroke-width="1" filter="url(#logoShadow)"/>
+<text data-name="Topbar / Brand 18px ExtraBold" x="44" y="35.8" text-anchor="start" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#1E293B" letter-spacing="-0.2">Орфография ЕГЭ</text>
+<rect data-name="Topbar / Streak pill" x="227.9" y="14" width="49.3" height="32.5" rx="999" fill="#FFF7ED" stroke="none" stroke-width="1"/>
+<path data-name="Icon / flame" transform="translate(238.9 22.7) scale(0.6250)" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" fill="#EA580C"/>
+<text data-name="Topbar / Streak text" x="257.9" y="34.8" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#EA580C">2</text>
+<rect data-name="Topbar / Ghost button Сбросить" x="287.1" y="14" width="84.9" height="32.5" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Topbar / Сбросить text" x="329.6" y="34.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Сбросить</text>
+<rect data-name="Topbar / border-bottom" x="0" y="60.5" width="390" height="1" rx="0" fill="#E2E8F0" stroke="none" stroke-width="1" opacity="0.7"/>
+<rect data-name="Tabs / Все задания" x="18" y="75.5" width="118.6" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Все задания text" x="77.3" y="99.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Все задания</text>
+<rect data-name="Tabs / Задание 9" x="144.6" y="75.5" width="104" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 9 text" x="196.6" y="99.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 9</text>
+<rect data-name="Tabs / Задание 10" x="256.6" y="75.5" width="110.2" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 10 text" x="311.6" y="99.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 10</text>
+<rect data-name="Tabs / Задание 11 (active)" x="374.7" y="75.5" width="106.8" height="37.9" rx="999" fill="#6366F1" stroke="#6366F1" stroke-width="1" filter="url(#tabShadow)"/>
+<text data-name="Tabs / Задание 11 text" x="428.1" y="99.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Задание 11</text>
+<rect data-name="Tabs / Задание 12" x="489.5" y="75.5" width="109.7" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 12 text" x="544.4" y="99.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 12</text>
+<rect data-name="Tabs / Задание 15" x="607.2" y="75.5" width="109.5" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 15 text" x="661.9" y="99.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 15</text>
+<rect data-name="Card / карточка r24" x="16" y="131.3" width="358" height="445.7" rx="20" fill="#FFFFFF" stroke="none" stroke-width="1" filter="url(#cardShadow)"/>
+<rect data-name="Card / Badge" x="142.1" y="161.3" width="105.7" height="31.9" rx="999" fill="#EEF2FF" stroke="none" stroke-width="1"/>
+<text data-name="Card / Badge text" x="195" y="182.2" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#6366F1">Задание 11</text>
+<text data-name="Card / Word segment" x="109" y="260.6" text-anchor="start" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#1E293B" letter-spacing="0.5" textLength="116.5" lengthAdjust="spacingAndGlyphs">звоноч</text>
+<rect data-name="Card / Slot (correct)" x="227.6" y="215.2" width="32.2" height="46" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+<text data-name="Card / Slot letter (correct)" x="243.7" y="247.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="800" fill="#10B981">е</text>
+<text data-name="Card / Word segment" x="261.8" y="260.6" text-anchor="start" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#1E293B" letter-spacing="0.5" textLength="19.2" lengthAdjust="spacingAndGlyphs">к</text>
+<rect data-name="Card / Feedback (ok)" x="32" y="287.2" width="326" height="177.8" rx="18" fill="#ECFDF5" stroke="none" stroke-width="1"/>
+<text data-name="Card / Feedback status" x="195" y="326.2" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#10B981">✓ Верно!</text>
+<text data-name="Card / Feedback answer" x="195" y="373.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#1E293B" letter-spacing="1">звоночек</text>
+<text data-name="Card / Feedback rule" x="195" y="409.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="400" fill="#64748B">-ек-/-ик-: если гласная выпадает</text>
+<text data-name="Card / Feedback rule" x="195" y="432.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="400" fill="#64748B">(беглая) — ек (звоночек).</text>
+<rect data-name="Card / Button Дальше →" x="110.2" y="491" width="169.5" height="60" rx="14" fill="#6366F1" stroke="none" stroke-width="1" filter="url(#btnShadow)"/>
+<text data-name="Card / Дальше text" x="195" y="527.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Дальше →</text>
+<g opacity="0.5" data-name="ErrBox / Работа над ошибками (disabled, opacity .5)">
+<rect data-name="ErrBox / кнопка dashed" x="16" y="599" width="358" height="53.3" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="7 5"/>
+<path data-name="Icon / wrench" transform="translate(80.4 618.2) scale(0.6250)" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-name="ErrBox / label" x="103.4" y="630.9" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#1E293B">Работа над ошибками</text>
+<rect data-name="ErrBox / counter pill" x="279.2" y="613" width="30.4" height="25.3" rx="999" fill="#FFF1F2" stroke="none" stroke-width="1"/>
+<text data-name="ErrBox / counter" x="294.4" y="630.9" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="800" fill="#F43F5E">0</text>
+</g>
+</svg>

@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2099" viewBox="0 0 1440 2099">
+<title>09 · Орфография ЕГЭ — Design Tokens &amp; Components</title>
+<defs>
+<linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#A5B4FC"/>
+</linearGradient>
+<filter id="cardShadow" x="-30%" y="-30%" width="160%" height="160%">
+<feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#1E293B" flood-opacity="0.16"/>
+</filter>
+<filter id="tabShadow" x="-30%" y="-60%" width="160%" height="220%">
+<feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#6366F1" flood-opacity="0.55"/>
+</filter>
+<filter id="btnShadow" x="-30%" y="-60%" width="160%" height="220%">
+<feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#6366F1" flood-opacity="0.60"/>
+</filter>
+<filter id="toastShadow" x="-30%" y="-80%" width="160%" height="260%">
+<feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#1E293B" flood-opacity="0.40"/>
+</filter>
+<filter id="logoShadow" x="-80%" y="-80%" width="260%" height="260%">
+<feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#6366F1" flood-opacity="0.60"/>
+</filter>
+</defs>
+<rect data-name="Background #F7F8FA" x="0" y="0" width="1440" height="2099" rx="0" fill="#F7F8FA" stroke="none" stroke-width="1"/>
+<rect data-name="Logo dot" x="48" y="46" width="20" height="20" rx="7" fill="url(#logoGrad)" stroke="none" stroke-width="1" filter="url(#logoShadow)"/>
+<text data-name="Title" x="78" y="65.1" text-anchor="start" font-family="Inter, sans-serif" font-size="26" font-weight="800" fill="#1E293B" letter-spacing="-0.3">Орфография ЕГЭ — токены и компоненты</text>
+<text data-name="Subtitle" x="48" y="96.9" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="400" fill="#64748B">Макет переноса сайта index.html в Figma · шрифт Inter · база 1672 слова (задания 9/10/11/12/15) · эмодзи заменены векторными иконками</text>
+<text data-name="Section / Цвета" x="48" y="147.9" text-anchor="start" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#1E293B">Цвета</text>
+<rect data-name="Color / bg" x="48" y="160" width="54" height="36" rx="8" fill="#F7F8FA" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Color / bg name" x="114" y="176.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">bg</text>
+<text data-name="Color / bg role" x="114" y="193.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">фон страницы</text>
+<text data-name="Color / bg hex" x="480" y="182.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#F7F8FA</text>
+<rect data-name="Color / card" x="496" y="160" width="54" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Color / card name" x="562" y="176.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">card</text>
+<text data-name="Color / card role" x="562" y="193.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">карточка</text>
+<text data-name="Color / card hex" x="928" y="182.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#FFFFFF</text>
+<rect data-name="Color / ink" x="944" y="160" width="54" height="36" rx="8" fill="#1E293B" stroke="none" stroke-width="1"/>
+<text data-name="Color / ink name" x="1010" y="176.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">ink</text>
+<text data-name="Color / ink role" x="1010" y="193.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">текст, toast</text>
+<text data-name="Color / ink hex" x="1376" y="182.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#1E293B</text>
+<rect data-name="Color / muted" x="48" y="212" width="54" height="36" rx="8" fill="#64748B" stroke="none" stroke-width="1"/>
+<text data-name="Color / muted name" x="114" y="228.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">muted</text>
+<text data-name="Color / muted role" x="114" y="245.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">вторичный текст</text>
+<text data-name="Color / muted hex" x="480" y="234.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#64748B</text>
+<rect data-name="Color / line" x="496" y="212" width="54" height="36" rx="8" fill="#E2E8F0" stroke="none" stroke-width="1"/>
+<text data-name="Color / line name" x="562" y="228.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">line</text>
+<text data-name="Color / line role" x="562" y="245.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">бордеры</text>
+<text data-name="Color / line hex" x="928" y="234.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#E2E8F0</text>
+<rect data-name="Color / accent" x="944" y="212" width="54" height="36" rx="8" fill="#6366F1" stroke="none" stroke-width="1"/>
+<text data-name="Color / accent name" x="1010" y="228.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">accent</text>
+<text data-name="Color / accent role" x="1010" y="245.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">primary, активный таб</text>
+<text data-name="Color / accent hex" x="1376" y="234.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#6366F1</text>
+<rect data-name="Color / accentH" x="48" y="264" width="54" height="36" rx="8" fill="#4F46E5" stroke="none" stroke-width="1"/>
+<text data-name="Color / accentH name" x="114" y="280.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">accentH</text>
+<text data-name="Color / accentH role" x="114" y="297.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">hover primary</text>
+<text data-name="Color / accentH hex" x="480" y="286.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#4F46E5</text>
+<rect data-name="Color / accentSoft" x="496" y="264" width="54" height="36" rx="8" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Color / accentSoft name" x="562" y="280.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">accentSoft</text>
+<text data-name="Color / accentSoft role" x="562" y="297.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">badge, filled-слот</text>
+<text data-name="Color / accentSoft hex" x="928" y="286.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#EEF2FF</text>
+<rect data-name="Color / logo gradient 135°" x="944" y="264" width="54" height="36" rx="8" fill="url(#logoGrad)" stroke="none" stroke-width="1"/>
+<text data-name="Color / logo gradient 135° name" x="1010" y="280.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">logo gradient 135°</text>
+<text data-name="Color / logo gradient 135° role" x="1010" y="297.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">#6366F1 → #A5B4FC</text>
+<text data-name="Color / logo gradient 135° hex" x="1376" y="286.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#6366F1 → #A5B4FC</text>
+<rect data-name="Color / ok" x="48" y="316" width="54" height="36" rx="8" fill="#10B981" stroke="none" stroke-width="1"/>
+<text data-name="Color / ok name" x="114" y="332.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">ok</text>
+<text data-name="Color / ok role" x="114" y="349.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">верно</text>
+<text data-name="Color / ok hex" x="480" y="338.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#10B981</text>
+<rect data-name="Color / okBg" x="496" y="316" width="54" height="36" rx="8" fill="#ECFDF5" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Color / okBg name" x="562" y="332.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">okBg</text>
+<text data-name="Color / okBg role" x="562" y="349.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">верно · фон</text>
+<text data-name="Color / okBg hex" x="928" y="338.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#ECFDF5</text>
+<rect data-name="Color / bad" x="944" y="316" width="54" height="36" rx="8" fill="#F43F5E" stroke="none" stroke-width="1"/>
+<text data-name="Color / bad name" x="1010" y="332.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">bad</text>
+<text data-name="Color / bad role" x="1010" y="349.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">ошибка</text>
+<text data-name="Color / bad hex" x="1376" y="338.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#F43F5E</text>
+<rect data-name="Color / badBg" x="48" y="368" width="54" height="36" rx="8" fill="#FFF1F2" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Color / badBg name" x="114" y="384.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">badBg</text>
+<text data-name="Color / badBg role" x="114" y="401.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">ошибка · фон</text>
+<text data-name="Color / badBg hex" x="480" y="390.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#FFF1F2</text>
+<rect data-name="Color / warnBg" x="496" y="368" width="54" height="36" rx="8" fill="#FFF7ED" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Color / warnBg name" x="562" y="384.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">warnBg</text>
+<text data-name="Color / warnBg role" x="562" y="401.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">streak и баннер · фон</text>
+<text data-name="Color / warnBg hex" x="928" y="390.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#FFF7ED</text>
+<rect data-name="Color / warnBorder / warnText" x="944" y="368" width="54" height="36" rx="8" fill="#FED7AA" stroke="none" stroke-width="1"/>
+<text data-name="Color / warnBorder / warnText name" x="1010" y="384.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">warnBorder / warnText</text>
+<text data-name="Color / warnBorder / warnText role" x="1010" y="401.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">баннер</text>
+<text data-name="Color / warnBorder / warnText hex" x="1376" y="390.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#FED7AA / #C2410C</text>
+<rect data-name="Color / streak" x="48" y="420" width="54" height="36" rx="8" fill="#EA580C" stroke="none" stroke-width="1"/>
+<text data-name="Color / streak name" x="114" y="436.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">streak</text>
+<text data-name="Color / streak role" x="114" y="453.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">серия ответов</text>
+<text data-name="Color / streak hex" x="480" y="442.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#EA580C</text>
+<rect data-name="Color / slotBg" x="496" y="420" width="54" height="36" rx="8" fill="#EEF0F6" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Color / slotBg name" x="562" y="436.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">slotBg</text>
+<text data-name="Color / slotBg role" x="562" y="453.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">пустой слот</text>
+<text data-name="Color / slotBg hex" x="928" y="442.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#EEF0F6</text>
+<rect data-name="Color / slotBorder" x="944" y="420" width="54" height="36" rx="8" fill="#E5E9F2" stroke="none" stroke-width="1"/>
+<text data-name="Color / slotBorder name" x="1010" y="436.6" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#1E293B">slotBorder</text>
+<text data-name="Color / slotBorder role" x="1010" y="453.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="400" fill="#64748B">пустой слот · бордер</text>
+<text data-name="Color / slotBorder hex" x="1376" y="442.2" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#64748B">#E5E9F2</text>
+<text data-name="Section / Типографика — Inter" x="48" y="509.9" text-anchor="start" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#1E293B">Типографика — Inter</text>
+<text data-name="Type / Brand «Орфография ЕГЭ»" x="48" y="536.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Brand «Орфография ЕГЭ»</text>
+<text data-name="Type / Brand «Орфография ЕГЭ» spec" x="378" y="536.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">ExtraBold 800 · 18px · tracking −0.2px (mobile 16px)</text>
+<text data-name="Type / Бейдж «Задание N»" x="48" y="562.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Бейдж «Задание N»</text>
+<text data-name="Type / Бейдж «Задание N» spec" x="378" y="562.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">Bold 700 · 14px · #6366F1 на #EEF2FF · padding 6px 15px · r999</text>
+<text data-name="Type / Табы / чипсы корней" x="48" y="588.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Табы / чипсы корней</text>
+<text data-name="Type / Табы / чипсы корней spec" x="378" y="588.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">SemiBold 600 · 14px / 13px · padding 9px 16px / 7px 12px · r999 · gap 8 / 7px</text>
+<text data-name="Type / Слово с пропусками" x="48" y="614.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Слово с пропусками</text>
+<text data-name="Type / Слово с пропусками spec" x="378" y="614.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">Bold 700 · 42px · letter-spacing 0.5px · lh 1.1 (mobile 32px)</text>
+<text data-name="Type / Слот буквы" x="48" y="640.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Слот буквы</text>
+<text data-name="Type / Слот буквы spec" x="378" y="640.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">ExtraBold 800 · 34px (mobile 27px) · min 36×54 r14 border 2px (mobile 30×46)</text>
+<text data-name="Type / Кнопки вариантов" x="48" y="666.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Кнопки вариантов</text>
+<text data-name="Type / Кнопки вариантов spec" x="378" y="666.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">Bold 700 · 22px (mobile 20px) · min 66×62, padding 0 22px (mobile 58×58 / 0 18px) · r14 border 2px</text>
+<text data-name="Type / Feedback" x="48" y="692.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Feedback</text>
+<text data-name="Type / Feedback spec" x="378" y="692.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">статус ExtraBold 800 · 20px · ответ ExtraBold 800 · 32px ls 1px (mobile 26px) · правило Regular 400 · 15px lh 1.55 muted max-width 460px</text>
+<text data-name="Type / Подсказка под вариантами" x="48" y="718.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Подсказка под вариантами</text>
+<text data-name="Type / Подсказка под вариантами spec" x="378" y="718.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">Regular 400 · 14px · #64748B</text>
+<text data-name="Type / Кнопка «Дальше →»" x="48" y="744.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Кнопка «Дальше →»</text>
+<text data-name="Type / Кнопка «Дальше →» spec" x="378" y="744.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">Bold 700 · 18px · min-height 60px · padding 0 36px · r14 · тень accent</text>
+<text data-name="Type / Toast" x="48" y="770.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Toast</text>
+<text data-name="Type / Toast spec" x="378" y="770.5" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">Medium 500 · 14px · белый на #1E293B · padding 12px 20px · r12 · снизу по центру, 2.2 c</text>
+<text data-name="Section / Компоненты и состояния" x="48" y="822" text-anchor="start" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#1E293B">Компоненты и состояния</text>
+<text data-name="Label / Табы — nav.tabs (активен «Задание 9»); в режиме ошибок активен только режим-баннер, ни один таб" x="48" y="846.2" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Табы — nav.tabs (активен «Задание 9»); в режиме ошибок активен только режим-баннер, ни один таб</text>
+<rect data-name="Tabs / Все задания" x="48" y="870" width="118.6" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Все задания text" x="107.3" y="893.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Все задания</text>
+<rect data-name="Tabs / Задание 9 (active)" x="174.6" y="870" width="104" height="37.9" rx="999" fill="#6366F1" stroke="#6366F1" stroke-width="1" filter="url(#tabShadow)"/>
+<text data-name="Tabs / Задание 9 text" x="226.6" y="893.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Задание 9</text>
+<rect data-name="Tabs / Задание 10" x="286.6" y="870" width="110.2" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 10 text" x="341.6" y="893.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 10</text>
+<rect data-name="Tabs / Задание 11" x="404.7" y="870" width="106.8" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 11 text" x="458.1" y="893.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 11</text>
+<rect data-name="Tabs / Задание 12" x="519.5" y="870" width="109.7" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 12 text" x="574.4" y="893.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 12</text>
+<rect data-name="Tabs / Задание 15" x="637.2" y="870" width="109.5" height="37.9" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="Tabs / Задание 15 text" x="691.9" y="893.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Задание 15</text>
+<text data-name="Label / Фильтр корней задания 9 — активен «Словарные» (на стартовом экране активен «Все типы»)" x="48" y="932.1" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Фильтр корней задания 9 — активен «Словарные» (на стартовом экране активен «Все типы»)</text>
+<text data-name="RootFilters / label" x="48" y="957.4" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#64748B">Корни · задание 9</text>
+<rect data-name="RootFilters / Все типы" x="48" y="969.9" width="83.6" height="32.5" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="RootFilters / Все типы text" x="89.8" y="990.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Все типы</text>
+<rect data-name="RootFilters / Словарные (active)" x="138.6" y="969.9" width="98" height="32.5" rx="999" fill="#EEF2FF" stroke="#6366F1" stroke-width="1"/>
+<text data-name="RootFilters / Словарные text" x="187.6" y="990.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#4F46E5">Словарные</text>
+<rect data-name="RootFilters / Проверяемые" x="243.6" y="969.9" width="116.3" height="32.5" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="RootFilters / Проверяемые text" x="301.7" y="990.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Проверяемые</text>
+<rect data-name="RootFilters / Чередующиеся" x="366.8" y="969.9" width="125.8" height="32.5" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text data-name="RootFilters / Чередующиеся text" x="429.7" y="990.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#64748B">Чередующиеся</text>
+<text data-name="Label / Бейдж" x="48" y="1036.5" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Бейдж</text>
+<text x="308" y="1036.5" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Серия (streak)</text>
+<text x="518" y="1036.5" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Ghost «Сбросить»: обычный / hover</text>
+<rect data-name="Comp / Badge" x="48" y="1044.3" width="102.7" height="31.9" rx="999" fill="#EEF2FF" stroke="none" stroke-width="1"/>
+<text x="99.3" y="1065.2" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#6366F1">Задание 9</text>
+<rect data-name="Comp / Streak pill" x="308" y="1041.3" width="56.8" height="37.3" rx="999" fill="#FFF7ED" stroke="none" stroke-width="1"/>
+<path data-name="Icon / flame" transform="translate(322 1052.5) scale(0.6250)" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" fill="#EA580C"/>
+<text x="341" y="1065.2" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="800" fill="#EA580C">3</text>
+<rect data-name="Comp / Ghost" x="518" y="1044.3" width="95.7" height="37.3" rx="999" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="565.8" y="1067.9" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#64748B">Сбросить</text>
+<rect data-name="Comp / Ghost hover" x="625.7" y="1044.3" width="95.7" height="37.3" rx="999" fill="#FFFFFF" stroke="#F43F5E" stroke-width="1"/>
+<text x="673.5" y="1067.9" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#F43F5E">Сбросить</text>
+<text data-name="Label / Слоты: пустой / заполненный / верный / ошибочный (в ошибке сайт показывает правильную букву красным)" x="48" y="1119.8" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Слоты: пустой / заполненный / верный / ошибочный (в ошибке сайт показывает правильную букву красным)</text>
+<text data-name="Card / Word segment" x="173.1" y="1181.2" text-anchor="start" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#1E293B" letter-spacing="0.5" textLength="24.8" lengthAdjust="spacingAndGlyphs">в</text>
+<rect data-name="Card / Slot (empty)" x="200.9" y="1125.6" width="36" height="54" rx="14" fill="#EEF0F6" stroke="#E5E9F2" stroke-width="2"/>
+<text data-name="Card / Word segment" x="239.9" y="1181.2" text-anchor="start" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#1E293B" letter-spacing="0.5" textLength="26.6" lengthAdjust="spacingAndGlyphs">н</text>
+<rect data-name="Card / Slot (filled)" x="269.5" y="1125.6" width="37.5" height="54" rx="14" fill="#EEF2FF" stroke="#6366F1" stroke-width="2"/>
+<text data-name="Card / Slot letter (filled)" x="288.3" y="1164.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="800" fill="#6366F1">и</text>
+<text data-name="Card / Word segment" x="310" y="1181.2" text-anchor="start" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#1E293B" letter-spacing="0.5" textLength="19.5" lengthAdjust="spacingAndGlyphs">г</text>
+<rect data-name="Card / Slot (correct)" x="332.5" y="1125.6" width="36.4" height="54" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+<text data-name="Card / Slot letter (correct)" x="350.7" y="1164.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="800" fill="#10B981">е</text>
+<text data-name="Card / Word segment" x="371.9" y="1181.2" text-anchor="start" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#1E293B" letter-spacing="0.5" textLength="27" lengthAdjust="spacingAndGlyphs">р</text>
+<rect data-name="Card / Slot (wrong) (shake-анимация в сайте)" x="401.9" y="1125.6" width="36.1" height="54" rx="14" fill="#FFF1F2" stroke="#F43F5E" stroke-width="2"/>
+<text data-name="Card / Slot letter (wrong)" x="419.9" y="1164.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="800" fill="#F43F5E">а</text>
+<text data-name="Card / Word segment" x="441" y="1181.2" text-anchor="start" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#1E293B" letter-spacing="0.5" textLength="21.9" lengthAdjust="spacingAndGlyphs">т</text>
+<text data-name="Label / Кнопки вариантов: обычный / hover / «нн» (ширина по контенту)" x="48" y="1219.8" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Кнопки вариантов: обычный / hover / «нн» (ширина по контенту)</text>
+<rect data-name="Comp / Choice а" x="48" y="1225.6" width="66" height="62" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="81" y="1264.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#1E293B">а</text>
+<text x="81" y="1307.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="400" fill="#64748B">обычный</text>
+<rect data-name="Comp / Choice е hover" x="126" y="1225.6" width="66" height="62" rx="14" fill="#FFFFFF" stroke="#6366F1" stroke-width="2" filter="url(#btnShadow)"/>
+<text x="159" y="1264.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#6366F1">е</text>
+<text x="159" y="1307.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="400" fill="#64748B">hover</text>
+<rect data-name="Comp / Choice нн" x="204" y="1225.6" width="71.4" height="62" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<text x="239.7" y="1264.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#1E293B">нн</text>
+<text x="239.7" y="1307.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="400" fill="#64748B">для Н/НН</text>
+<text data-name="Label / Основная кнопка: обычная / hover" x="48" y="1329.8" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Основная кнопка: обычная / hover</text>
+<rect data-name="Comp / Next" x="48" y="1335.6" width="169.5" height="60" rx="14" fill="#6366F1" stroke="none" stroke-width="1" filter="url(#btnShadow)"/>
+<text x="132.8" y="1371.9" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Дальше →</text>
+<rect data-name="Comp / Next hover" x="233.5" y="1335.6" width="169.5" height="60" rx="14" fill="#4F46E5" stroke="none" stroke-width="1"/>
+<text x="318.3" y="1371.9" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Дальше →</text>
+<text x="318.3" y="1415.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="400" fill="#64748B">hover: #4F46E5</text>
+<text data-name="Label / Кнопка «Работа над ошибками»: включена (3) / выключена (0, opacity .5)" x="48" y="1433.8" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Кнопка «Работа над ошибками»: включена (3) / выключена (0, opacity .5)</text>
+<g data-name="ErrBox / Работа над ошибками">
+<rect data-name="ErrBox / кнопка dashed" x="48" y="1435.6" width="520" height="53.3" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="7 5"/>
+<path data-name="Icon / wrench" transform="translate(193.7 1454.8) scale(0.6250)" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-name="ErrBox / label" x="216.7" y="1467.5" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#1E293B">Работа над ошибками</text>
+<rect data-name="ErrBox / counter pill" x="392.5" y="1449.6" width="29.8" height="25.3" rx="999" fill="#FFF1F2" stroke="none" stroke-width="1"/>
+<text data-name="ErrBox / counter" x="407.4" y="1467.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="800" fill="#F43F5E">3</text>
+</g>
+<g opacity="0.5" data-name="ErrBox / Работа над ошибками (disabled, opacity .5)">
+<rect data-name="ErrBox / кнопка dashed" x="592" y="1435.6" width="520" height="53.3" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="7 5"/>
+<path data-name="Icon / wrench" transform="translate(737.4 1454.8) scale(0.6250)" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-name="ErrBox / label" x="760.4" y="1467.5" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#1E293B">Работа над ошибками</text>
+<rect data-name="ErrBox / counter pill" x="936.2" y="1449.6" width="30.4" height="25.3" rx="999" fill="#FFF1F2" stroke="none" stroke-width="1"/>
+<text data-name="ErrBox / counter" x="951.4" y="1467.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="800" fill="#F43F5E">0</text>
+</g>
+<text data-name="Label / Режим-баннер и Toast-уведомления" x="48" y="1527.1" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Режим-баннер и Toast-уведомления</text>
+<rect data-name="ModeBanner / Работа над ошибками" x="48" y="1534.9" width="648" height="39.9" rx="14" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1"/>
+<path data-name="Icon / wrench" transform="translate(64 1546.9) scale(0.6667)" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-name="ModeBanner / text" x="86" y="1559.8" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#C2410C">Режим «Работа над ошибками»</text>
+<text data-name="ModeBanner / Выйти (underline)" x="657.4" y="1559.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#C2410C">Выйти</text>
+<line x1="634.9" y1="1563.9" x2="680" y2="1563.9" stroke="#C2410C" stroke-width="1.4"/>
+<rect data-name="Comp / Toast 1" x="728" y="1536.9" width="192.3" height="43.9" rx="12" fill="#1E293B" stroke="none" stroke-width="1" filter="url(#toastShadow)"/>
+<text x="748" y="1563.8" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF">Прогресс сброшен</text>
+<g data-name="Icon / rotate" transform="translate(886.3 1551.9) scale(0.5833)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></g>
+<rect data-name="Comp / Toast 2" x="728" y="1590.8" width="322.6" height="43.9" rx="12" fill="#1E293B" stroke="none" stroke-width="1" filter="url(#toastShadow)"/>
+<text x="748" y="1617.7" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF">Пока нет ошибок — тренируйся дальше!</text>
+<text data-name="Label / Feedback: верно / ошибка" x="48" y="1652.9" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#64748B">Feedback: верно / ошибка</text>
+<rect data-name="Comp / Feedback ok" x="48" y="1660.7" width="648" height="163.1" rx="18" fill="#ECFDF5" stroke="none" stroke-width="1"/>
+<text x="372" y="1699.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#10B981">✓ Верно!</text>
+<text x="372" y="1752.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#1E293B" letter-spacing="1">винегрет</text>
+<text x="372" y="1790.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="400" fill="#64748B">Словарное слово, запомнить: винегрет.</text>
+<rect data-name="Comp / Feedback bad" x="720" y="1660.7" width="648" height="163.1" rx="18" fill="#FFF1F2" stroke="none" stroke-width="1"/>
+<text x="1044" y="1699.7" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#F43F5E">✗ Ошибка</text>
+<text x="1044" y="1752.3" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#1E293B" letter-spacing="1">кошечка</text>
+<text x="1044" y="1790.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="400" fill="#64748B">В суффиксах -ечк-/-ичк-: кошечка.</text>
+<text data-name="Section / Заметки по макету и логике" x="48" y="1883.7" text-anchor="start" font-family="Inter, sans-serif" font-size="17" font-weight="800" fill="#1E293B">Заметки по макету и логике</text>
+<text data-name="Note" x="48" y="1910.3" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">•  База: 1672 слова — задание 9: 792 (словарные 544 · проверяемые 111 · чередующиеся 137), задания 10 / 11 / 12 / 15 — по 220 слов.</text>
+<text data-name="Note" x="48" y="1934.3" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">•  Карточка: вопрос → слоты заполняются по порядку слева направо → «✓ Верно!» / «✗ Ошибка» + правильный ответ и правило + кнопка «Дальше →».</text>
+<text data-name="Note" x="48" y="1958.3" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">•  Клавиатура: одиночные буквы вводятся с клавиатуры; Enter или пробел — «Дальше». Многосимвольные варианты (нн, пре/при) — кликом.</text>
+<text data-name="Note" x="48" y="1982.3" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">•  Ошибка добавляет слово в «Работу над ошибками» (localStorage: ege_errors); верный ответ в этом режиме убирает его. Серия: ege_streak/ege_best.</text>
+<text data-name="Note" x="48" y="2006.3" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">•  Контейнер .app: max-width 680px, padding 12px 16px 48px. Карточка r24, padding 38px 28px 34px, тень 0 18px 40px −16px rgba(30,41,59,.16).</text>
+<text data-name="Note" x="48" y="2030.3" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">•  Брейкпоинт ≤480px: карточка r20 padding 30px 16px 26px, слово 32px, слот 30×46 / 27px, варианты 58×58 / 20px, ответ 26px (экраны 07–08).</text>
+<text data-name="Note" x="48" y="2054.3" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="400" fill="#1E293B">•  Hover: варианты и primary-кнопка приподнимаются на 1–2px с тенью; «Сбросить» при hover — красная граница и текст (#F43F5E).</text>
+</svg>

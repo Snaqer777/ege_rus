@@ -1,0 +1,12 @@
+{
+  "name": "Орфография ЕГЭ — Mockup",
+  "id": "ege-rus-orthography-mockup",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-loading",
+  "networkAccess": {
+    "allowedDomains": ["none"],
+    "reasoning": "Плагин только рисует локальные слои в текущем файле Figma, сеть не нужна."
+  }
+}
